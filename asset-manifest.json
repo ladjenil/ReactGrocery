@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ReactGrocery/static/css/main.c19114b0.css",
+    "main.js": "/ReactGrocery/static/js/main.12b839e0.js",
+    "index.html": "/ReactGrocery/index.html",
+    "main.c19114b0.css.map": "/ReactGrocery/static/css/main.c19114b0.css.map",
+    "main.12b839e0.js.map": "/ReactGrocery/static/js/main.12b839e0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c19114b0.css",
+    "static/js/main.12b839e0.js"
+  ]
+}
